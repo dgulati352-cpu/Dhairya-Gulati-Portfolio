@@ -24,10 +24,10 @@ export default function Footer() {
             <span className="w-1.5 h-1.5 rounded-full bg-[#D4AF37] shadow-[0_0_10px_#D4AF37]"></span>
           </div>
           <p className="text-[11px] text-[#D4AF37] font-extrabold uppercase tracking-widest">
-            Mobile App & UI/UX Design Studio
+            Web Development · AI/ML · SEO
           </p>
           <p className="text-xs text-stone-400 font-medium max-w-xs mt-0.5">
-            Crafting world-class mobile apps & digital products for global clients.
+            BCA AI/ML student building web projects and working on SEO in Saharanpur, India.
           </p>
         </div>
 
