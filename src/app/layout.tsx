@@ -83,7 +83,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Dhairya Gulati | Mobile App & UI/UX Designer",
+    title: "Dhairya Gulati | Web Developer, AI/ML Student & SEO Practitioner",
     description:
       "Portfolio of Dhairya Gulati, BCA AI/ML student, web developer and SEO practitioner in Saharanpur, India.",
     images: [PROFILE_IMAGE],
