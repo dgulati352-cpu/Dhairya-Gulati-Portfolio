@@ -66,7 +66,7 @@ export default function Hero() {
           >
             Dhairya Gulati <br />
             <span className="gold-text-gradient font-serif">
-              Crafting Apps That Scale Global Tech & Startups
+              Web Development, AI/ML & SEO Projects
             </span>
           </motion.h1>
 
@@ -77,7 +77,7 @@ export default function Hero() {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="text-base sm:text-lg text-stone-300 max-w-xl mb-8 leading-relaxed font-medium"
           >
-            Official Portfolio of Dhairya Gulati: Mobile App & UI/UX Specialist crafting high-converting iOS & Android applications, SaaS interfaces, and digital product experiences for global clients.
+            I’m Dhairya Gulati, a BCA AI/ML student at Chitkara University (2025–2028), based in Saharanpur, India. I build web projects and work on SEO, digital experiences and emerging technology.
           </motion.p>
 
           {/* CTAs */}
@@ -129,8 +129,8 @@ export default function Hero() {
               <Star className="w-4 h-4 fill-[#D4AF37]" />
             </div>
             <div className="flex flex-col">
-              <span className="text-[10px] font-extrabold uppercase tracking-wider text-[#D4AF37]">Top Rated</span>
-              <span className="text-[9px] font-semibold text-stone-400">UI/UX Specialist</span>
+              <span className="text-[10px] font-extrabold uppercase tracking-wider text-[#D4AF37]">Portfolio</span>
+              <span className="text-[9px] font-semibold text-stone-400">Web Development & SEO</span>
             </div>
           </motion.div>
 
@@ -146,8 +146,8 @@ export default function Hero() {
               <Smartphone className="w-4 h-4 text-emerald-400" />
             </div>
             <div className="flex flex-col">
-              <span className="text-[10px] font-extrabold uppercase tracking-wider text-emerald-400">iOS & Android</span>
-              <span className="text-[9px] font-semibold text-stone-400">Native Quality</span>
+              <span className="text-[10px] font-extrabold uppercase tracking-wider text-emerald-400">Web & Digital Projects</span>
+              <span className="text-[9px] font-semibold text-stone-400">Selected Work</span>
             </div>
           </motion.div>
 

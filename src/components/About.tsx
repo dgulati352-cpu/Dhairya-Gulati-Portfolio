@@ -6,20 +6,20 @@ import { GraduationCap, MapPin, Building, Globe, Sparkles, Wrench } from "lucide
 import Image from "next/image";
 
 const SOFTWARE_TOOLS = [
-  "Figma",
-  "Framer",
-  "Adobe XD",
-  "Illustrator",
-  "Photoshop"
+  "HTML",
+  "CSS",
+  "Python",
+  "GitHub",
+  "SEO"
 ];
 
 const EXPERTISE_TAGS = [
-  "Design Systems",
-  "Information Architecture (IA)",
-  "Conversion Optimization",
-  "Usability Testing",
-  "Mobile Wireframing",
-  "Interactive Prototyping"
+  "Web Development",
+  "Search Engine Optimization",
+  "Artificial Intelligence",
+  "Machine Learning",
+  "On-Page SEO",
+  "Digital Projects"
 ];
 
 export default function About() {
@@ -33,10 +33,10 @@ export default function About() {
         <div className="text-center mb-16">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#121212] border border-[#D4AF37]/40 text-xs uppercase font-bold tracking-[0.25em] text-[#D4AF37] mb-3 shadow-xl">
             <Sparkles className="w-3.5 h-3.5 text-[#D4AF37] animate-pulse" />
-            <span>Designer Profile</span>
+            <span>About Dhairya</span>
           </div>
           <h2 className="font-serif text-3xl md:text-5xl font-extrabold text-white tracking-tight">
-            Dhairya Gulati — Product & Mobile App Designer
+            Dhairya Gulati — Web Developer & BCA AI/ML Student
           </h2>
         </div>
 
@@ -54,7 +54,7 @@ export default function About() {
               <div className="relative w-full aspect-[4/3.3] sm:aspect-[4/3.5] rounded-2xl overflow-hidden bg-[#1a1614] mb-3 border border-[#D4AF37]/20">
                 <Image
                   src="/portrait.png"
-                  alt="Dhairya Gulati — Mobile App & UI/UX Designer in Saharanpur, India"
+                  alt="Dhairya Gulati — Web Developer and BCA AI/ML student in Saharanpur, India"
                   fill
                   className="object-cover object-[center_15%] group-hover:scale-[1.05] transition-transform duration-700 ease-out"
                   style={{ objectPosition: "center 15%" }}
@@ -75,7 +75,7 @@ export default function About() {
 
               <div className="text-center w-full px-2 py-1.5">
                 <h4 className="font-serif text-xl font-extrabold gold-text-gradient mb-0.5">Dhairya Gulati</h4>
-                <p className="text-xs font-bold text-stone-400 uppercase tracking-wider">Mobile App & UI/UX Specialist</p>
+                <p className="text-xs font-bold text-stone-400 uppercase tracking-wider">Web Developer & SEO Practitioner</p>
               </div>
             </div>
           </motion.div>
@@ -99,10 +99,10 @@ export default function About() {
                 CORE POSITIONING
               </span>
               <h4 className="font-serif text-lg sm:text-xl font-bold text-white leading-snug italic mb-3">
-                "Dhairya Gulati designs high-converting digital products for global clients & startups."
+                "Dhairya Gulati is a BCA AI/ML student who builds web projects and works on SEO and digital experiences."
               </h4>
               <p className="text-stone-300 text-xs sm:text-sm leading-relaxed font-medium">
-                I believe exceptional digital product design is the catalyst for global scale. Modern tech startups and international brands deserve world-class mobile app experiences that delight users and drive revenue worldwide.
+                I study Artificial Intelligence and Machine Learning at Chitkara University while building practical web projects and working on search engine optimization. My interests include web development, AI/ML, SEO and digital product experiences.
               </p>
             </motion.div>
 
@@ -118,8 +118,8 @@ export default function About() {
                 </div>
                 <div>
                   <h5 className="text-[10px] uppercase tracking-wider font-bold text-stone-400 mb-0.5">Education</h5>
-                  <p className="text-xs font-bold text-white">Chitkara University</p>
-                  <p className="text-[10px] text-stone-400">Chandigarh, India</p>
+                  <p className="text-xs font-bold text-white">BCA — AI & ML</p>
+                  <p className="text-[10px] text-stone-400">Chitkara University · 2025–2028</p>
                 </div>
               </motion.div>
 
@@ -133,8 +133,8 @@ export default function About() {
                 </div>
                 <div>
                   <h5 className="text-[10px] uppercase tracking-wider font-bold text-stone-400 mb-0.5">Availability</h5>
-                  <p className="text-xs font-bold text-white">Global Remote</p>
-                  <p className="text-[10px] text-stone-400">Serving Clients Worldwide</p>
+                  <p className="text-xs font-bold text-white">Saharanpur, India</p>
+                  <p className="text-[10px] text-stone-400">Uttar Pradesh</p>
                 </div>
               </motion.div>
 
@@ -148,8 +148,8 @@ export default function About() {
                 </div>
                 <div>
                   <h5 className="text-[10px] uppercase tracking-wider font-bold text-stone-400 mb-0.5">Target Sectors</h5>
-                  <p className="text-xs font-bold text-white">Global Clients & Startups</p>
-                  <p className="text-[10px] text-stone-400">SaaS, E-Commerce & Mobile Apps</p>
+                  <p className="text-xs font-bold text-white">Web & Digital Projects</p>
+                  <p className="text-[10px] text-stone-400">Websites, SEO & Product Concepts</p>
                 </div>
               </motion.div>
 
@@ -163,8 +163,8 @@ export default function About() {
                 </div>
                 <div>
                   <h5 className="text-[10px] uppercase tracking-wider font-bold text-stone-400 mb-0.5">Design Focus</h5>
-                  <p className="text-xs font-bold text-white">Conversion & Global Scale</p>
-                  <p className="text-[10px] text-stone-400">Figma Design Systems</p>
+                  <p className="text-xs font-bold text-white">AI/ML & SEO</p>
+                  <p className="text-[10px] text-stone-400">Python, HTML & CSS</p>
                 </div>
               </motion.div>
             </div>
@@ -187,14 +187,14 @@ export default function About() {
             </div>
             <div>
               <h5 className="text-xs uppercase tracking-widest font-extrabold text-[#D4AF37]">Toolkit & Capabilities</h5>
-              <p className="text-[11px] text-stone-400 font-medium">Software tools, design systems, and core product capabilities</p>
+              <p className="text-[11px] text-stone-400 font-medium">Technologies and areas of practical work</p>
             </div>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div>
               <span className="text-[10px] uppercase font-bold text-stone-400 block mb-2.5 tracking-wider">
-                Software & Tooling
+                Technical Skills
               </span>
               <div className="flex flex-wrap gap-2">
                 {SOFTWARE_TOOLS.map((tool) => (
@@ -211,7 +211,7 @@ export default function About() {
 
             <div>
               <span className="text-[10px] uppercase font-bold text-stone-400 block mb-2.5 tracking-wider">
-                Design Expertise
+                Areas of Interest
               </span>
               <div className="flex flex-wrap gap-2">
                 {EXPERTISE_TAGS.map((tag) => (

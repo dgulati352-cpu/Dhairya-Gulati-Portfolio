@@ -34,19 +34,19 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Dhairya Gulati | Mobile App & UI/UX Designer in Saharanpur",
+    default: "Dhairya Gulati | Web Developer, AI/ML Student & SEO Practitioner",
     template: "%s | Dhairya Gulati",
   },
   description:
-    "Portfolio of Dhairya Gulati, a mobile app and UI/UX designer based in Saharanpur, Uttar Pradesh, India. Explore selected digital product concepts, mobile app interfaces, and Figma-based design work.",
+    "Official portfolio of Dhairya Gulati, a BCA Artificial Intelligence & Machine Learning student at Chitkara University (2025–2028), based in Saharanpur, Uttar Pradesh, India. Explore web development, SEO work, and digital projects.",
   keywords: [
     "Dhairya Gulati",
     "Dhairya Gulati portfolio",
-    "UI/UX designer in Saharanpur",
-    "mobile app designer India",
-    "product design portfolio",
-    "Figma UI/UX design",
-    "iOS and Android app design",
+    "web developer in Saharanpur",
+    "BCA AI ML student Chitkara University",
+    "SEO practitioner India",
+    "Dhairya Gulati web development",
+    "HTML CSS Python",
   ],
   authors: [{ name: "Dhairya Gulati", url: SITE_URL }],
   creator: "Dhairya Gulati",
@@ -65,9 +65,9 @@ export const metadata: Metadata = {
     canonical: SITE_URL,
   },
   openGraph: {
-    title: "Dhairya Gulati | Mobile App & UI/UX Designer",
+    title: "Dhairya Gulati | Web Developer & AI/ML Student",
     description:
-      "Explore the portfolio and selected mobile app and digital product design work of Dhairya Gulati, based in Saharanpur, India.",
+      "Explore web development, SEO and digital projects by Dhairya Gulati, a BCA AI/ML student based in Saharanpur, India.",
     url: SITE_URL,
     siteName: "Dhairya Gulati Portfolio",
     locale: "en_IN",
@@ -77,7 +77,7 @@ export const metadata: Metadata = {
         url: PROFILE_IMAGE,
         width: 1200,
         height: 630,
-        alt: "Dhairya Gulati — Mobile App & UI/UX Designer",
+        alt: "Dhairya Gulati — Web Developer & AI/ML Student",
       },
     ],
   },
@@ -85,7 +85,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Dhairya Gulati | Mobile App & UI/UX Designer",
     description:
-      "Portfolio of Dhairya Gulati, a mobile app and UI/UX designer based in Saharanpur, India.",
+      "Portfolio of Dhairya Gulati, BCA AI/ML student, web developer and SEO practitioner in Saharanpur, India.",
     images: [PROFILE_IMAGE],
     creator: "@dhairyagulati",
   },
@@ -110,7 +110,7 @@ export const metadata: Metadata = {
     shortcut: "/icon.png",
     apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
   },
-  category: "design",
+  category: "technology",
 };
 
 // Keep identity data concise, consistent, and grounded in the public portfolio.
@@ -122,9 +122,9 @@ const personJsonLd = {
   alternateName: "Dhairya",
   url: SITE_URL,
   image: PROFILE_IMAGE,
-  jobTitle: "Mobile App & UI/UX Designer",
+  jobTitle: "Web Developer and SEO Practitioner",
   description:
-    "Dhairya Gulati is a mobile app and UI/UX designer based in Saharanpur, Uttar Pradesh, India.",
+    "Dhairya Gulati is a BCA student specializing in Artificial Intelligence and Machine Learning at Chitkara University (2025–2028). Based in Saharanpur, Uttar Pradesh, India, he builds web projects and works on SEO and digital projects.",
   address: {
     "@type": "PostalAddress",
     addressLocality: "Saharanpur",
@@ -136,22 +136,20 @@ const personJsonLd = {
     name: "Chitkara University",
   },
   knowsAbout: [
+    "Web development",
+    "HTML",
+    "CSS",
+    "Python",
+    "Artificial intelligence",
+    "Machine learning",
+    "Search engine optimization",
+    "Technical SEO",
+    "On-page SEO",
     "UI/UX design",
-    "Mobile app design",
-    "Figma",
-    "Product design",
-    "Wireframing",
-    "Interactive prototyping",
-    "Design systems",
-    "iOS app design",
-    "Android app design",
+    "Digital product development",
   ],
   sameAs: [
-    "https://www.linkedin.com/in/dhairyagulati",
-    "https://www.instagram.com/dg_fotography",
     "https://github.com/dgulati352-cpu",
-    "https://dribbble.com/dhairyagulati",
-    "https://www.behance.net/dhairyagulati",
   ],
 };
 
@@ -171,9 +169,9 @@ const profilePageJsonLd = {
   "@type": ["WebPage", "ProfilePage"],
   "@id": `${SITE_URL}#profilepage`,
   url: SITE_URL,
-  name: "Dhairya Gulati | Mobile App & UI/UX Designer in Saharanpur",
+  name: "Dhairya Gulati | Web Developer & AI/ML Student in Saharanpur",
   description:
-    "Portfolio and profile of Dhairya Gulati, a mobile app and UI/UX designer based in Saharanpur, Uttar Pradesh, India.",
+    "Official profile of Dhairya Gulati, a BCA AI/ML student at Chitkara University, web developer and SEO practitioner based in Saharanpur, Uttar Pradesh, India.",
   inLanguage: "en-IN",
   isPartOf: { "@id": WEBSITE_ID },
   about: { "@id": PERSON_ID },
